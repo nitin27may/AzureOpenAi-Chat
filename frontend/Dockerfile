@@ -1,5 +1,5 @@
 # Create image based off of the official Node 22 image
-FROM node:22-alpine as builder
+FROM node:26-alpine as builder
 
 # Copy dependency definitions
 COPY package*.json ./
