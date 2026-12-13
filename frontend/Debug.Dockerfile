@@ -1,5 +1,5 @@
 # Create image based off of the official 12.8-alpine
-FROM node:22-alpine
+FROM node:26-alpine
 
 # Disable Angular CLI analytics
 ENV NG_CLI_ANALYTICS=ci
